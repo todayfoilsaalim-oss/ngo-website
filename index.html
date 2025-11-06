@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HopeRise Foundation | Empowering Lives</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+ <!-- ========== Premium Header / Navbar ========== -->
+<header class="navbar">
+  <div class="container">
+    <div class="logo">
+      <img src="assets/images/Hope Rise Foundation Logo1.png" alt="NGO Logo">
+      <h1>HopeFoundation</h1>
+    </div>
+
+    <nav class="nav-links" id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#causes">Causes</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+
+      <!-- Dropdown Menu -->
+      <div class="dropdown">
+        <button class="dropbtn">More <i class="arrow-down"></i></button>
+        <div class="dropdown-content">
+          <a href="#">Volunteer</a>
+          <a href="#">Donor</a>
+          <a href="#">Admin Login</a>
+        </div>
+      </div>
+
+      <a href="#donate" class="donate-btn">Donate</a>
+    </nav>
+
+    <div class="menu-toggle" id="menuToggle">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+  <section class="hero" id="home">
+    <h2>Empowering Lives, One Step at a Time</h2>
+    <p>HopeRise Foundation is committed to transforming lives through education, healthcare, and sustainable development initiatives.</p>
+    <a href="#projects" class="btn">Discover Our Impact</a>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Founded in 2010, HopeRise Foundation is a non-profit organization working tirelessly to uplift underprivileged communities. Our mission is to foster equality, education, and empowerment by providing opportunities that create lasting change.</p>
+  </section>
+
+  <!-- ===== HOME PAGE SECTION ===== -->
+<section id="notices" class="notices-section">
+  <div class="container">
+    <h2>🔔 Important Updates & Announcements</h2>
+    <p class="section-subtitle">
+      Stay connected with our latest news, events, and notifications.<br>
+    </p>
+
+    <div class="notice-grid" id="homeGrid">
+      <!-- 2 latest news cards appear here -->
+    </div>
+
+    <button class="view-all-btn" onclick="showAll()">View All Updates</button>
+  </div>
+</section>
+
+<!-- ===== ALL UPDATES PAGE ===== -->
+<section id="allUpdates">
+  <h2>📢 All Updates & Notices</h2>
+  <div class="notice-grid" id="allGrid"></div>
+  <button class="view-all-btn" onclick="hideAll()">← Back to Home</button>
+</section>
+
+<!-- ===== MODAL POPUPS (Dynamic) ===== -->
+<div id="modalContainer"></div>     
+  <section id="projects">
+    <h2>Our Key Initiatives</h2>
+    <div class="projects">
+      <div class="project-card">
+        <img src="assets/images/project1.jpg" alt="Education Program">
+        <h3>Education for Every Child</h3>
+        <p>Delivering free education and mentorship to children in remote and rural areas to build a brighter future.</p>
+      </div>
+      <div class="project-card">
+        <img src="assets/images/project2.jpg" alt="Healthcare Program">
+        <h3>Health & Hygiene Drive</h3>
+        <p>Conducting medical camps, hygiene awareness, and health education sessions across multiple communities.</p>
+      </div>
+      <div class="project-card">
+        <img src="assets/images/project3.jpg" alt="Women Empowerment">
+        <h3>Women Empowerment</h3>
+        <p>Encouraging self-reliance through skill-based training and entrepreneurship support for women.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery-section">
+  <h2>Our Gallery</h2>
+  <p class="gallery-subtitle">
+    Glimpses of our initiatives and moments that inspire change.
+  </p>
+
+  <div class="modern-gallery">
+    <div class="gallery-card">
+      <img src="assets/images/gal1.jpg" alt="Education Drive">
+      <div class="gallery-overlay">
+        <h3>Education Drive</h3>
+        <p>Empowering children through learning programs.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <img src="assets/images/gal2.jpg" alt="Health Camp">
+      <div class="gallery-overlay">
+        <h3>Health Camp</h3>
+        <p>Providing medical help and spreading awareness.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <img src="assets/images/gal3.jpg" alt="Women Empowerment">
+      <div class="gallery-overlay">
+        <h3>Women Empowerment</h3>
+        <p>Training and skill development for women.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <img src="assets/images/gal4.jpg" alt="Community Support">
+      <div class="gallery-overlay">
+        <h3>Community Support</h3>
+        <p>Distributing food, clothes, and basic needs.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <img src="assets/images/gal1.jpg" alt="Volunteer Meet">
+      <div class="gallery-overlay">
+        <h3>Volunteer Meet</h3>
+        <p>Celebrating our team’s contribution to society.</p>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <img src="assets/images/gal4.jpg" alt="Fundraising Drive">
+      <div class="gallery-overlay">
+        <h3>Fundraising Drive</h3>
+        <p>Uniting hearts for a noble cause.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section id="donate" class="donate-section">
+  <div class="container">
+    <h2>Support Our Mission</h2>
+    <p class="donate-subtitle">
+      Your small contribution can bring a big change. Join hands with us to empower lives and create a better tomorrow.
+    </p>
+
+    <div class="donation-options">
+      <div class="donate-card">
+        <div class="icon-circle"><i class="fa-solid fa-building-columns"></i></div>
+        <h3>Bank Transfer</h3>
+        <p><strong>Account Name:</strong> Helping Hands NGO</p>
+        <p><strong>Account No:</strong> 1234567890</p>
+        <p><strong>IFSC Code:</strong> ABCD0123456</p>
+        <p><strong>Bank:</strong> State Bank of India</p>
+      </div>
+
+      <div class="donate-card">
+        <div class="icon-circle"><i class="fa-solid fa-qrcode"></i></div>
+        <h3>UPI / QR Code</h3>
+        <img src="assets/images/qr.png" alt="QR Code for Donation">
+        <p>Scan to donate instantly via Google Pay, PhonePe, or Paytm.</p>
+      </div>
+    </div>
+
+    <!-- New visual guide for payment methods -->
+    <div class="payment-guide">
+      <p class="guide-text">You can also donate securely using</p>
+      <div class="payment-icons">
+        <div class="pay-item"><i class="fa-solid fa-credit-card"></i><span>Debit / Credit Card</span></div>
+        <div class="pay-item"><i class="fa-solid fa-mobile-screen-button"></i><span>UPI</span></div>
+        <div class="pay-item"><i class="fa-solid fa-wallet"></i><span>Pay Later</span></div>
+        <div class="pay-item"><i class="fa-solid fa-shield-halved"></i><span>Secure Gateway</span></div>
+      </div>
+    </div>
+
+    <a href="donations/donate.html" target="_donatepage" class="donate-now-btn">
+      <i class="fa-solid fa-hand-holding-heart"></i> Donate Now
+    </a>
+  </div>
+</section>
+
+
+
+    <section id="contact" class="contact-section">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p class="contact-subtitle">
+        We’d love to hear from you! Whether you have a question, want to volunteer, or wish to support our cause — reach out anytime.
+      </p>
+
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <form action="https://formspree.io/f/manlwvra" method="POST" class="contact-form">
+          <div class="form-group">
+            <input type="text" name="name" placeholder="Your Full Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" name="email" placeholder="Your Email Address" required>
+          </div>
+          <div class="form-group">
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="send-btn">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+
+        <!-- Contact Info -->
+        <div class="contact-info-card">
+          <h3><i class="fa-solid fa-headset"></i> Get in Touch</h3>
+          <ul>
+            <li><i class="fa-solid fa-location-dot"></i> 21 NGO Street, Rampur, Uttar Pradesh, India</li>
+            <li><i class="fa-solid fa-phone"></i> +91 96398 19829</li>
+            <li><i class="fa-solid fa-envelope"></i> info@helpinghandsngo.org</li>
+            <li><i class="fa-solid fa-clock"></i> Mon - Sat, 10:00 AM - 6:00 PM</li>
+          </ul>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+ <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>Helping Hands NGO</h3>
+      <p>
+        We are a non-profit organization dedicated to empowering communities and bringing positive change through education, health, and social welfare.
+      </p>
+
+      <div class="footer-contact">
+        <p><i class="fa-solid fa-location-dot"></i> 21 NGO Street, Rampur, Uttar Pradesh, India</p>
+        <p><i class="fas fa-phone"></i> +91 96398 19829</p>
+        <p><i class="fa-solid fa-envelope"></i> info@helpinghandsngo.org</p>
+        <p><i class="fa-solid fa-registered"></i> Reg. No: NGO/UP/2025/HRF-9823</p>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+        <li><a href="#about"><i class="fa-solid fa-angle-right"></i> About</a></li>
+        <li><a href="#projects"><i class="fa-solid fa-angle-right"></i> Projects</a></li>
+        <li><a href="#contact"><i class="fa-solid fa-angle-right"></i> Contact</a></li>
+        <li><a href="#donate"><i class="fa-solid fa-angle-right"></i> Donate</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h4>More Links</h4>
+      <ul>
+        <li><a href="Volunteer.html"><i class="fa-solid fa-angle-right"></i> Volunteer</a></li>
+        <li><a href="Donor.html"><i class="fa-solid fa-angle-right"></i> Donor</a></li>
+        <li><a href="Admin Login.html"><i class="fa-solid fa-angle-right"></i> Admin Login</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Helping Hands NGO | Designed & Developed by 
+      <strong>Mohd Aalim</strong> 
+      <a href="#"><i class="fab fa-instagram"></i> @aalim_siddiqui11</a>
+    </p>
+  </div>
+
+  <!-- 🔹 Back to Top Button -->
+  <button id="backToTop" title="Go to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+</footer>
+
+
+<script src="js/debug.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
